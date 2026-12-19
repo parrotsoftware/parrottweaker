@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=ParrotTweaker
+Comment=Настройка оформления и окон
+Exec=parrottweaker
+Icon=preferences-desktop-theme
+Terminal=false
+Type=Application
+Categories=Settings;DesktopSettings;GTK;
+
